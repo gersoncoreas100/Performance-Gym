@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Register for the Performance Gym Student membership." />
+    <title>Performance Gym | Student Registration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src = "javaScript/events.js" defer></script> <!--Calendar content comes from here-->
+    <script src = "javaScript/script.js" defer></script>
+    
+  </head>
+  <body onLoad="startup()">
+    <header>
+      <div class="container header-inner">
+        <a href="index.html"><img class="logo" src="images/PG-logo.png" alt="Performance Gym logo" /></a>
+        <div class="gym-name">PERFORMANCE <span>GYM</span></div>
+        <nav>
+          <a href="index.html">About Us</a>
+          <a href="membership.html">Membership</a>
+          <a class="active" href="creativity.html">Virtual Tour &amp; Events</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="container calendar-container"><div id = "calendar"><!--filled by java script in javaScript/script.js --></div></div> 
+      </section>
+
+      <section class="section-muted">
+          <div class="container " align="center">
+                <h2>Virtual tour</h2>
+                <p>use the contorls under the image to look around our gym </p>
+                <img id="slide" name="slideshow" src="images/gym-interior.jpg" alt ="slide show" />
+                <p>
+                    <a href="javascript:doBack()">Back</a>
+                    &nbsp;&nbsp;&nbsp;
+                    <a href="javascript:doNext()">Next</a>
+                </p>
+            </div>
+      </section>
+    </main>
+    <p class="credits">
+      slide photo 1 by
+      <a href=https://unsplash.com/photos/gym-with-weightlifting-equipment-fqMu99l8sqo target="_blank" rel="noopener">Samuel Girven</a>
+      on Unsplash (Unsplash License).
+    </p>
+    
+    <p class="credits">
+      Slide photos 2-4 by
+      <a href=https://unsplash.com/@craigology target="_blank" rel="noopener">craigology</a>
+      on Unsplash (Unsplash License).
+    </p>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="footer-brand" href="index.html">PERFORMANCE GYM</a>
+        <p>Relax. Train. Perform.</p>
+        <p class="copyright">&copy; 2026 Performance Gym. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
